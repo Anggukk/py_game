@@ -29,8 +29,6 @@ def main_game():
     while True:
         enemy = choose_character("상대 캐릭터를 선택하세요 : ")
         battle = BattleManager(player, enemy)
-        battle.start_battle()
-
         winner = battle.start_battle()
 
         if winner == player:

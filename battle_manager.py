@@ -28,7 +28,6 @@ class BattleManager:
                 print(f"{first.get_name()}가 쓰러졌습니다! 전투 종료!")
                 break
 
-            return self.player if self.player.is_alive() else self.enemy
             time.sleep(1)
 
         winner = self.player if self.player.is_alive() else self.enemy
